@@ -4,8 +4,8 @@ This project is a Claude skill made of Markdown and small scripts, so most contr
 
 ## Ways to contribute
 1. **Report a changed or broken official page** (issue form "Official page changed").
-2. **Add a country** in `skills/move-abroad/references/countries/`. See `docs/add-a-country.md`.
-3. **Add a scholarship** to `skills/move-abroad/references/scholarships/catalogue.md` (official page only).
+2. **Add a country** in `plugin/skills/move-abroad/references/countries/`. See `docs/add-a-country.md`.
+3. **Add a scholarship** to `plugin/skills/move-abroad/references/scholarships.md` (official page only).
 4. **Add an eval scenario** in `evals/scenarios/`.
 5. **Fix docs and typos.**
 

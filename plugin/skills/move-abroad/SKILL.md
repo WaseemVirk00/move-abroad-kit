@@ -11,7 +11,7 @@ Helps a person see which routes abroad they can realistically use, what is missi
 
 ## 0. Find or create the workspace
 
-1. Look for `move-abroad/` in the working directory (it holds `profile.md`, `routes.md`, `scholarships.csv`, `sponsored-jobs.csv`, `documents.md`).
+1. Look for `move-abroad/` in the working directory (it holds `profile.md`, `routes.md`, `scholarships.md`, `sponsored-jobs.md`, `documents.md`).
 2. If it does not exist, run **Setup** (section 1) and copy the starter files from `templates/` into it.
 3. If it exists, read `profile.md` and the trackers before doing anything else.
 
@@ -48,10 +48,10 @@ Helps a person see which routes abroad they can realistically use, what is missi
 
 ## 3. Scholarships
 
-1. Read `references/scholarships/catalogue.md` for the list of programmes and their official pages.
+1. Read `references/scholarships.md` for the list of programmes and their official pages.
 2. Open each official page and read: current status (open, closed, opening soon), deadline, level (bachelor, master, PhD, short course), eligible nationalities, required work experience, language test, and what it covers.
 3. Keep only scholarships that are open or opening within 90 days, that accept the user's nationality, and whose level and field fit the profile. Drop the rest with a reason.
-4. Add or update rows in `move-abroad/scholarships.csv` (never duplicate a programme for the same intake year).
+4. Add or update rows in `move-abroad/scholarships.md` (never duplicate a programme for the same intake year).
 5. Report: deadline, programme, level, what it covers, the one or two things the user still needs, official link, date checked. Sort by deadline.
 
 ## 4. Visa-sponsored jobs
@@ -60,7 +60,7 @@ Helps a person see which routes abroad they can realistically use, what is missi
 2. Search only fresh postings (past week) that mention visa sponsorship, relocation or a work permit for the user's target roles and countries.
 3. Drop postings that say "no sponsorship", "must have the right to work", "citizens only" or "local candidates only".
 4. Where an official sponsor register exists (UK, Netherlands), check the employer's legal name against it and mark the job "sponsor confirmed" or "not on register".
-5. Record kept jobs in `move-abroad/sponsored-jobs.csv`. Applying is outside this skill: hand the list to job-apply-kit if installed, or list the jobs for the user.
+5. Record kept jobs in `move-abroad/sponsored-jobs.md`. Applying is outside this skill: hand the list to job-apply-kit if installed, or list the jobs for the user.
 
 ## 5. Document checklist
 
@@ -80,4 +80,4 @@ Helps a person see which routes abroad they can realistically use, what is missi
 
 ## 7. Weekly report ("what's new")
 
-Re-check deadlines in `scholarships.csv` and statuses in `routes.md`, then report: deadlines in the next 30 days, routes whose rules changed since the last check (say what changed), new sponsored jobs, and the next three actions.
+Re-check deadlines in `scholarships.md` and statuses in `routes.md`, then report: deadlines in the next 30 days, routes whose rules changed since the last check (say what changed), new sponsored jobs, and the next three actions.

@@ -6,7 +6,7 @@ body:
     id: file
     attributes:
       label: Reference file
-      placeholder: skills/move-abroad/references/countries/uk.md
+      placeholder: plugin/skills/move-abroad/references/countries/uk.md
     validations:
       required: true
   - type: input
