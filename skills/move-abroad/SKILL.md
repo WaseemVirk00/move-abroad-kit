@@ -1,6 +1,6 @@
 ---
 name: move-abroad
-description: Honest relocation planner for anyone who wants to work or study abroad. Builds a profile once, then checks skilled-work visa routes (Germany, UK, Gulf and more), finds open scholarships, finds visa-sponsored jobs checked against official sponsor lists, and builds document checklists. Every rule and deadline is read from the official page at run time and shown with its link and date. Use when the user says things like "which visa can I get", "check my visa options", "find scholarships", "find jobs with visa sponsorship", "how do I move to Germany", or "what documents do I need".
+description: Honest relocation planner for anyone who wants to work or study abroad. Builds a profile once, then checks skilled-work visa routes (Germany, UK, Netherlands, Canada, Gulf and more), estimates points scores (Canada Express Entry, Germany Opportunity Card), finds open scholarships, finds visa-sponsored jobs checked against official sponsor lists, and builds document checklists. Every rule and deadline is read from the official page at run time and shown with its link and date. Use when the user says things like "which visa can I get", "check my visa options", "what is my CRS score", "calculate my points", "find scholarships", "find jobs with visa sponsorship", "how do I move to Germany", or "what documents do I need".
 ---
 
 # Move Abroad
@@ -35,6 +35,15 @@ Helps a person see which routes abroad they can realistically use, what is missi
 4. Never mark a route "Meets" on a guess. If a fact is missing from the profile, ask or mark the route "Close" with the missing fact named.
 5. Write the result to `move-abroad/routes.md`: route, verdict, what is missing, next step, official link, date checked.
 6. Report as a short table, best routes first, with the official link and the date you read it on each row.
+
+## 2a. Points calculator ("what is my score")
+
+1. Pick the points file for the route in `references/points/` (for example `references/points/canada.md` or `references/points/germany.md`). If none exists, say so and offer only the official tool's link.
+2. Open the official table named in the file and read the **current** points for each factor and the current pass mark or recent cut-offs. Never use point values from memory or from the file.
+3. Take each fact from `profile.md`. If a fact is missing (a test score, years in a field, ECA status), ask for it or score that factor as 0 and label it "missing".
+4. Show a table: factor, the user's fact, points, and the official link. Add the total, the pass mark or the recent cut-off range, and the date read.
+5. Show the **three changes that would add the most points** with what each takes (for example "a higher English test score: +N points, about 2 months to prepare"). Only list changes the user can really make.
+6. Say that this is an estimate and that the official calculator or self-check (linked) is the authority. Write the score and date to `move-abroad/routes.md`.
 
 ## 3. Scholarships
 

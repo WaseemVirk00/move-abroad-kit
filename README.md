@@ -1,6 +1,6 @@
 # move-abroad-kit
 
-An honest relocation planner for Claude. Tell it about yourself once, and it shows which skilled-work visas, scholarships and visa-sponsored jobs fit you, what is still missing, and what to do next.
+An honest relocation planner for Claude. Tell it about yourself once, and it shows your points scores and which skilled-work visas, scholarships and visa-sponsored jobs fit you, what is still missing, and what to do next.
 
 Every rule, threshold and deadline is read from the **official page at run time** and shown with its link and the date it was read. Visa rules change often, so nothing is answered from memory.
 
@@ -11,6 +11,7 @@ Every rule, threshold and deadline is read from the **official page at run time*
 | Command | What you get |
 |---|---|
 | `/move-setup` | Builds your relocation profile from your CV plus a few questions |
+| `/points` | Your estimated score for Canada Express Entry (CRS) or the Germany Opportunity Card, and the three changes that would raise it most |
 | `/visa-check` | Each route in your target countries marked **Meets**, **Close**, **Not now** or **Not checked**, with what is missing |
 | `/scholarships` | Open scholarships that accept your nationality and level, sorted by deadline |
 | `/sponsored-jobs` | Fresh jobs offering visa sponsorship, checked against official sponsor registers |
@@ -18,10 +19,12 @@ Every rule, threshold and deadline is read from the **official page at run time*
 
 It also flags relocation scams: agents asking for visa fees, "guaranteed" visas, and employers missing from official sponsor registers.
 
-## Countries and programmes (v0.1)
+## Countries and programmes (v0.2)
 
 - **Germany**: Opportunity Card, EU Blue Card, qualified professionals, degree recognition (anabin)
 - **United Kingdom**: Skilled Worker (with the licensed sponsor register), Global Talent
+- **Netherlands**: Highly skilled migrant (with the IND sponsor register), EU Blue Card, orientation year
+- **Canada**: Express Entry (FSWP and CRS), Provincial Nominee Program, Global Talent Stream
 - **Gulf**: UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman (employer-sponsored visas, attestation, licensed agents)
 - **Scholarships**: DAAD, Chevening, Erasmus Mundus, Stipendium Hungaricum, Türkiye Burslari, MEXT, GKS, HEC Pakistan
 
