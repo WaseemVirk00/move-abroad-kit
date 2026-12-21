@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2] - 2026-12-21
+### Changed
+- Plugin moved to `plugin/` so the folder submitted to the Claude plugin directory holds only Markdown, JSON and an icon. The marketplace now points to `./plugin`; install commands are unchanged.
+- Tracker templates are Markdown tables instead of CSV files.
+- Scholarship catalogue moved to `references/scholarships.md`.
+- Structure check now enforces the directory's allowed file types in `plugin/`.
+
 ## [0.3.1] - 2026-12-21
 ### Changed
 - Ready for the Claude plugin directory: author, display name, icon, support link, marketplace description, and a README section on what the plugin reads, writes and sends.

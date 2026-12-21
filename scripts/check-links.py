@@ -11,9 +11,11 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if __import__("os").name == "nt" and not str(ROOT).startswith("\\\\?\\"):
+    ROOT = Path("\\\\?\\" + str(ROOT))  # allow paths over 260 characters on Windows
 URL = re.compile(r"https://[^\s)|>`]+")
 seen = set()
-for md in sorted((ROOT / "skills").glob("*/references/**/*.md")):
+for md in sorted((ROOT / "plugin" / "skills").glob("*/references/**/*.md")):
     for url in URL.findall(md.read_text(encoding="utf-8")):
         url = url.rstrip(".,;")
         if url in seen or "{" in url:

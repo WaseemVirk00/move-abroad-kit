@@ -49,7 +49,7 @@ Then run `/move-setup` in an empty folder. Your profile and trackers are saved i
 
 ## What it reads, writes and sends
 
-- **Reads:** public official web pages (government, embassy and scholarship sites listed in `skills/move-abroad/references/`), job sites the user is already signed in to when searching for sponsored jobs, and the CV file the user points it to.
+- **Reads:** public official web pages (government, embassy and scholarship sites listed in `plugin/skills/move-abroad/references/`), job sites the user is already signed in to when searching for sponsored jobs, and the CV file the user points it to.
 - **Writes:** only the local `move-abroad/` folder in the user's working directory (profile and trackers).
 - **Sends:** nothing. It submits no forms or applications, sends no messages or emails, and uploads no data. It contains no scripts that run on install; the `scripts/` folder holds repository checks for contributors only.
 - **No accounts or keys** are needed beyond the user's own Claude setup.

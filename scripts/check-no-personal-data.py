@@ -14,6 +14,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if __import__("os").name == "nt" and not str(ROOT).startswith("\\\\?\\"):
+    ROOT = Path("\\\\?\\" + str(ROOT))  # allow paths over 260 characters on Windows
 SKIP_DIRS = {".git", "node_modules", "__pycache__"}
 BINARY_EXT = {".pdf", ".docx", ".doc", ".zip", ".xlsx", ".pptx"}
 TEXT_EXT = {".md", ".txt", ".json", ".yml", ".yaml", ".csv", ".py", ".toml", ""}

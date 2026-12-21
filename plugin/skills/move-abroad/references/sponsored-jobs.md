@@ -15,4 +15,4 @@ Last verified: 2026-12-21
 Mark each job "sponsor confirmed", "not on register" or "no register for this country".
 
 ## Recording
-Append to `move-abroad/sponsored-jobs.csv`: date found, company, role, country, link, sponsorship wording quoted (under 15 words), register check result.
+Append to `move-abroad/sponsored-jobs.md`: date found, company, role, country, link, sponsorship wording quoted (under 15 words), register check result.

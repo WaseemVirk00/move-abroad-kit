@@ -17,6 +17,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if __import__("os").name == "nt" and not str(ROOT).startswith("\\\\?\\"):
+    ROOT = Path("\\\\?\\" + str(ROOT))  # allow paths over 260 characters on Windows
+PLUGIN = ROOT / "plugin"
 errors = []
 COUNTRY_SECTIONS = ["## Routes", "## Documents from your home country", "## Scams and gotchas", "## Official sources"]
 
@@ -38,7 +41,7 @@ def frontmatter(path):
     return data
 
 
-skills_dir = ROOT / "skills"
+skills_dir = PLUGIN / "skills"
 skill_files = sorted(skills_dir.glob("*/SKILL.md"))
 if not skill_files:
     err("no skills/*/SKILL.md found")
@@ -67,7 +70,7 @@ for md in skills_dir.glob("*/references/**/*.md"):
     head = "\n".join(text.splitlines()[:6])
     if not re.search(r"Last verified:\s*\d{4}-\d{2}-\d{2}", head):
         err(f"{rel}: missing 'Last verified: YYYY-MM-DD' near the top")
-    if "/countries/" in rel or "/scholarships/" in rel or "/points/" in rel:
+    if "/countries/" in rel or rel.endswith("/scholarships.md") or "/points/" in rel:
         if not re.search(r"^Status:\s*(starter|reviewed)", head, re.M):
             err(f"{rel}: needs 'Status: starter|reviewed'")
         if not re.search(r"https://", text):
@@ -77,19 +80,19 @@ for md in skills_dir.glob("*/references/**/*.md"):
             if s not in text:
                 err(f"{rel}: missing section '{s}'")
 
-for cmd in sorted((ROOT / "commands").glob("*.md")):
+for cmd in sorted((PLUGIN / "commands").glob("*.md")):
     fm = frontmatter(cmd)
     if not fm or not fm.get("description"):
         err(f"{cmd.relative_to(ROOT)}: missing description frontmatter")
 
 version = None
 try:
-    data = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
+    data = json.loads((PLUGIN / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
     version = data.get("version")
     if not version:
-        err(".claude-plugin/plugin.json: missing version")
+        err("plugin/.claude-plugin/plugin.json: missing version")
 except Exception as e:  # noqa: BLE001
-    err(f".claude-plugin/plugin.json invalid: {e}")
+    err(f"plugin/.claude-plugin/plugin.json invalid: {e}")
 try:
     json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
 except Exception as e:  # noqa: BLE001
@@ -98,6 +101,19 @@ except Exception as e:  # noqa: BLE001
 changelog = ROOT / "CHANGELOG.md"
 if version and (not changelog.exists() or f"[{version}]" not in changelog.read_text(encoding="utf-8")):
     err(f"CHANGELOG.md has no entry for version {version}")
+
+# Plugin directory: community plugins may only contain Markdown, text, JSON, YAML, images and a plain SVG icon
+ALLOWED = {".md", ".txt", ".json", ".yml", ".yaml", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".svg"}
+for f in PLUGIN.rglob("*"):
+    if f.is_file():
+        relp = f.relative_to(ROOT).as_posix()
+        if f.name != "LICENSE" and f.suffix.lower() not in ALLOWED:
+            err(f"{relp}: file type not allowed in the plugin folder by the Claude plugin directory")
+        elif f.suffix.lower() != ".svg" and f.name != "LICENSE" and f.suffix.lower() in {".md", ".txt", ".json", ".yml", ".yaml"} and f.read_text(encoding="utf-8").startswith("#!"):
+            err(f"{relp}: starts with #!")
+for name in ("README.md", "LICENSE"):
+    if not (PLUGIN / name).exists():
+        err(f"plugin/{name} is required by the Claude plugin directory")
 
 if errors:
     print("validate-skill: FAILED")
