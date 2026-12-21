@@ -25,12 +25,21 @@ On older versions:
 
 | Command | What you get |
 |---|---|
-| `/move-setup` | Builds your relocation profile from your CV plus a few questions |
+| `/move-plan` | The full personalised report: profile check, visa options with your chances, scholarships, a country ranking and a step-by-step action plan |
+| `/move-setup` | Builds your profile from your CV, then asks everything else in one go: nationality, age, grades per degree, language tests, budget, preferred countries |
+| `/compare` | Countries side by side (best visa, requirements, costs, deadlines, official links) and the top 3 ranked for your profile, budget and goals |
+| `/action-plan` | Your steps in order with start-by dates, documents, costs and deadlines |
 | `/points` | Your estimated score for Canada Express Entry (CRS), the Germany Opportunity Card or the Austria Red-White-Red Card, and the three changes that would raise it most |
-| `/visa-check` | Each route in your target countries marked Meets, Close, Not now or Not checked, with what is missing |
-| `/scholarships` | Open scholarships that accept your nationality and level, sorted by deadline |
+| `/visa-check` | Each route in your target countries marked Meets, Close, Not now or Not checked, with the share of requirements you meet, an estimated success range and what is missing |
+| `/scholarships` | Scholarships matched to your profile with eligibility match, estimated chances, coverage and deadlines; ones you can't apply to are listed with the reason |
 | `/sponsored-jobs` | Fresh jobs offering visa sponsorship, checked against official sponsor registers |
 | `/docs-checklist` | The documents for one route, in the right order, with expiry warnings |
+
+## How the numbers work
+
+- **Eligibility match** is counted, not guessed: requirements you meet out of all requirements on the official page (for example "5 of 6, 83%"). Missing facts count as unknown, never as met.
+- **Success chance** is always a labelled range (for example "30-50%, estimate") with its basis next to it: published official data where it exists (such as recent points cut-offs), otherwise a stated rule. Never a single exact number, never above 90%.
+- **Ranking** shows its parts (match, chance, cost against your budget, goal fit, your preference), so you can see why a country is first.
 
 It also flags relocation scams: agents asking for visa fees, "guaranteed" visas, and employers missing from official sponsor registers.
 

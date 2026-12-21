@@ -1,5 +1,5 @@
 ---
-description: Set up your relocation profile (imports your CV, creates the move-abroad/ workspace)
+description: Build your relocation profile: CV plus nationality, age, grades, languages, budget and preferred countries
 ---
 
-Use the move-abroad skill (section 1). Options from me (for example a country, "masters", "dry run"): $ARGUMENTS
+Use the move-abroad skill (section 1: intake). Options from me (for example a CV path): $ARGUMENTS
