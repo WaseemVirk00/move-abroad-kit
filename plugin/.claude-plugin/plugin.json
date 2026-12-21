@@ -1,8 +1,8 @@
 {
   "name": "move-abroad-kit",
   "displayName": "Move Abroad Kit",
-  "version": "0.3.3",
-  "description": "Honest relocation planner: checks skilled-work visa routes, estimates points scores, finds scholarships and visa-sponsored jobs, and builds document checklists from official sources.",
+  "version": "0.4.0",
+  "description": "Honest, personalised relocation planner: compares countries, shows your eligibility and estimated chances for visas, universities and scholarships, ranks the best countries for you and builds an action plan, all from official sources.",
   "author": {
     "name": "Muhammad Waseem",
     "url": "https://github.com/WaseemVirk00"

@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.4.0] - 2026-12-21
+### Added
+- Full intake before any check: passport nationality, age, each degree with length, total years and grades on the original scale, languages, budget, preferred and ruled-out countries; an intake gate stops checks on a partial profile.
+- Eligibility match (computed) and success estimate (labelled range with its basis) for every visa route, scholarship and university programme (`references/estimates.md`).
+- Country comparison and ranking (`/compare`) with costs, deadlines and official links, and a visible score breakdown.
+- Scholarship matching with an "Excluded" table that gives the reason; university programmes for study goals.
+- Personalised action plan (`/action-plan`) ordered by dependencies and dates, and a full report (`/move-plan`).
+- `references/credentials.md`: degree recognition bodies and the 2-year bachelor's pitfall.
+- Evals 13 to 18; example comparison and plan.
+
 ## [0.3.3] - 2026-12-21
 ### Changed
 - Directory icon is now a 512x512 PNG (`./assets/icon.png`); the listing did not show the SVG.
