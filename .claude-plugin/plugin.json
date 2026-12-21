@@ -1,9 +1,23 @@
 {
   "name": "move-abroad-kit",
-  "version": "0.3.0",
+  "displayName": "Move Abroad Kit",
+  "version": "0.3.1",
   "description": "Honest relocation planner: checks skilled-work visa routes, estimates points scores, finds scholarships and visa-sponsored jobs, and builds document checklists from official sources.",
+  "author": {
+    "name": "Muhammad Waseem",
+    "url": "https://github.com/WaseemVirk00"
+  },
+  "icon": "assets/icon.svg",
   "license": "MIT",
   "homepage": "https://github.com/WaseemVirk00/move-abroad-kit",
   "repository": "https://github.com/WaseemVirk00/move-abroad-kit",
-  "keywords": ["immigration", "visa", "scholarships", "relocation", "work-abroad", "careers"]
+  "supportUrl": "https://github.com/WaseemVirk00/move-abroad-kit/issues",
+  "keywords": [
+    "immigration",
+    "visa",
+    "scholarships",
+    "relocation",
+    "work-abroad",
+    "careers"
+  ]
 }
