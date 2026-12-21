@@ -1,0 +1,8 @@
+# Personal relocation data must never be committed (examples/move-abroad is fake data)
+/move-abroad/
+*.pdf
+*.docx
+*.jpg
+*.png
+.env
+__pycache__/

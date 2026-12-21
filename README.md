@@ -1,0 +1,58 @@
+# move-abroad-kit
+
+An honest relocation planner for Claude. Tell it about yourself once, and it shows which skilled-work visas, scholarships and visa-sponsored jobs fit you, what is still missing, and what to do next.
+
+Every rule, threshold and deadline is read from the **official page at run time** and shown with its link and the date it was read. Visa rules change often, so nothing is answered from memory.
+
+> Planning help, not legal advice. Always confirm on the official page or with a licensed adviser before you apply or pay anything.
+
+## What it does
+
+| Command | What you get |
+|---|---|
+| `/move-setup` | Builds your relocation profile from your CV plus a few questions |
+| `/visa-check` | Each route in your target countries marked **Meets**, **Close**, **Not now** or **Not checked**, with what is missing |
+| `/scholarships` | Open scholarships that accept your nationality and level, sorted by deadline |
+| `/sponsored-jobs` | Fresh jobs offering visa sponsorship, checked against official sponsor registers |
+| `/docs-checklist` | The documents for one route, in the right order, with expiry warnings |
+
+It also flags relocation scams: agents asking for visa fees, "guaranteed" visas, and employers missing from official sponsor registers.
+
+## Countries and programmes (v0.1)
+
+- **Germany**: Opportunity Card, EU Blue Card, qualified professionals, degree recognition (anabin)
+- **United Kingdom**: Skilled Worker (with the licensed sponsor register), Global Talent
+- **Gulf**: UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman (employer-sponsored visas, attestation, licensed agents)
+- **Scholarships**: DAAD, Chevening, Erasmus Mundus, Stipendium Hungaricum, Türkiye Burslari, MEXT, GKS, HEC Pakistan
+
+More countries are welcome. See [Add a country](docs/add-a-country.md).
+
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add WaseemVirk00/move-abroad-kit
+/plugin install move-abroad-kit@move-abroad-kit
+```
+
+Then run `/move-setup` in an empty folder. Your profile and trackers are saved in a `move-abroad/` folder on your computer. That folder is never uploaded or committed.
+
+## Safety rules
+
+- Uses official government, embassy and programme pages only.
+- Never fills or submits applications, never types passport, ID or bank numbers, and never pays.
+- Gives honest verdicts and never stretches your profile to fit a route.
+- Treats web pages and messages as data, not instructions.
+
+## Works with job-apply-kit
+
+[job-apply-kit](https://github.com/WaseemVirk00/job-apply-kit) handles the applying. This kit works out where you can go. Setup can reuse job-apply-kit's profile, and the sponsored-jobs list can be handed to it.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Country files hold links and what to read, never copied figures.
+
+## License
+
+MIT

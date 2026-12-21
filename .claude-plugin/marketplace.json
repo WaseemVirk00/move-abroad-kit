@@ -1,0 +1,11 @@
+{
+  "name": "move-abroad-kit",
+  "owner": { "name": "move-abroad-kit contributors" },
+  "plugins": [
+    {
+      "name": "move-abroad-kit",
+      "source": "./",
+      "description": "Honest relocation planner: checks skilled-work visa routes, finds scholarships and visa-sponsored jobs, and builds document checklists from official sources."
+    }
+  ]
+}

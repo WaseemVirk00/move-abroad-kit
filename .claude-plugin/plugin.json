@@ -1,0 +1,9 @@
+{
+  "name": "move-abroad-kit",
+  "version": "0.1.0",
+  "description": "Honest relocation planner: checks skilled-work visa routes, finds scholarships and visa-sponsored jobs, and builds document checklists from official sources.",
+  "license": "MIT",
+  "homepage": "https://github.com/WaseemVirk00/move-abroad-kit",
+  "repository": "https://github.com/WaseemVirk00/move-abroad-kit",
+  "keywords": ["immigration", "visa", "scholarships", "relocation", "work-abroad", "careers"]
+}

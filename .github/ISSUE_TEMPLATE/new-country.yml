@@ -1,0 +1,21 @@
+name: Request or add a country
+description: Ask for a new country file, or offer to write one
+labels: [country]
+body:
+  - type: input
+    id: country
+    attributes:
+      label: Country
+    validations:
+      required: true
+  - type: textarea
+    id: routes
+    attributes:
+      label: Routes to cover, with official links
+      description: Government or embassy pages only.
+  - type: checkboxes
+    id: write
+    attributes:
+      label: Contribution
+      options:
+        - label: I can write this country file

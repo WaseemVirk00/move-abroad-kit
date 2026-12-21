@@ -1,0 +1,21 @@
+name: Official page changed
+description: A linked official page moved, broke, or its rules changed
+labels: [source]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Reference file
+      placeholder: skills/move-abroad/references/countries/uk.md
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link that changed
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What changed
