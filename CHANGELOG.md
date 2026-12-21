@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.3.3] - 2026-12-21
+### Changed
+- Directory icon is now a 512x512 PNG (`./assets/icon.png`); the listing did not show the SVG.
+
 ## [0.3.2] - 2026-12-21
 ### Changed
 - Plugin moved to `plugin/` so the folder submitted to the Claude plugin directory holds only Markdown, JSON and an icon. The marketplace now points to `./plugin`; install commands are unchanged.
