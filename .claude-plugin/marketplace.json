@@ -1,6 +1,10 @@
 {
   "name": "move-abroad-kit",
-  "owner": { "name": "move-abroad-kit contributors" },
+  "description": "Relocation planning plugins: skilled-work visas, points scores, scholarships and visa-sponsored jobs from official sources.",
+  "owner": {
+    "name": "Muhammad Waseem",
+    "url": "https://github.com/WaseemVirk00"
+  },
   "plugins": [
     {
       "name": "move-abroad-kit",

@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.3.1] - 2026-12-21
+### Changed
+- Ready for the Claude plugin directory: author, display name, icon, support link, marketplace description, and a README section on what the plugin reads, writes and sends.
+
 ## [0.3.0] - 2026-12-21
 ### Added
 - Europe batch 1: country files for Ireland (Critical Skills and General Employment Permits), Austria (Red-White-Red Card categories, job-seeker visa, EU Blue Card), Sweden (work permit, EU Blue Card, permit to look for work), Portugal (highly qualified residency visa, remote work visa, EU Blue Card; Skilled Job Seeker Visa marked not yet available) and Spain (highly qualified professionals and EU Blue Card through UGE).
