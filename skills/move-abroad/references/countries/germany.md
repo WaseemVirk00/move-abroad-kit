@@ -10,12 +10,12 @@ Links checked on the date above. Salary thresholds, points tables, proof-of-fund
 ### Opportunity Card (Chancenkarte): job-search visa
 - For: skilled people without a job offer who want to look for work in Germany for a limited period, with limited part-time work allowed.
 - Read from the page: the basic conditions (recognised qualification, or a qualification plus points), the points criteria (partial recognition, language skills in German and English, work experience, age, previous stays, partner), the proof-of-funds amount, and how long the card lasts.
-- Official: https://www.make-it-in-germany.com/en/visa-residence/types/job-search-opportunity-card
+- Official: https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search
 
 ### EU Blue Card
 - For: university graduates with a job offer that pays at least the current threshold. A lower threshold applies to shortage occupations and recent graduates. IT specialists may qualify through professional experience without a degree: check the page for the current years-of-experience rule.
 - Read from the page: degree requirement and recognition, current salary thresholds (standard and lower), the IT-experience exception, and the path to permanent residence.
-- Official: https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card
+- Official: https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card
 
 ### Residence permit for qualified professionals
 - For: people with a recognised degree or recognised vocational training and a job offer in a related field.

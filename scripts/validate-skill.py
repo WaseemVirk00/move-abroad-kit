@@ -67,7 +67,7 @@ for md in skills_dir.glob("*/references/**/*.md"):
     head = "\n".join(text.splitlines()[:6])
     if not re.search(r"Last verified:\s*\d{4}-\d{2}-\d{2}", head):
         err(f"{rel}: missing 'Last verified: YYYY-MM-DD' near the top")
-    if "/countries/" in rel or "/scholarships/" in rel:
+    if "/countries/" in rel or "/scholarships/" in rel or "/points/" in rel:
         if not re.search(r"^Status:\s*(starter|reviewed)", head, re.M):
             err(f"{rel}: needs 'Status: starter|reviewed'")
         if not re.search(r"https://", text):
