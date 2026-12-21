@@ -11,7 +11,7 @@ Every rule, threshold and deadline is read from the **official page at run time*
 | Command | What you get |
 |---|---|
 | `/move-setup` | Builds your relocation profile from your CV plus a few questions |
-| `/points` | Your estimated score for Canada Express Entry (CRS) or the Germany Opportunity Card, and the three changes that would raise it most |
+| `/points` | Your estimated score for Canada Express Entry (CRS), the Germany Opportunity Card or the Austria Red-White-Red Card, and the three changes that would raise it most |
 | `/visa-check` | Each route in your target countries marked **Meets**, **Close**, **Not now** or **Not checked**, with what is missing |
 | `/scholarships` | Open scholarships that accept your nationality and level, sorted by deadline |
 | `/sponsored-jobs` | Fresh jobs offering visa sponsorship, checked against official sponsor registers |
@@ -19,11 +19,17 @@ Every rule, threshold and deadline is read from the **official page at run time*
 
 It also flags relocation scams: agents asking for visa fees, "guaranteed" visas, and employers missing from official sponsor registers.
 
-## Countries and programmes (v0.2)
+## Countries and programmes (v0.3)
 
 - **Germany**: Opportunity Card, EU Blue Card, qualified professionals, degree recognition (anabin)
 - **United Kingdom**: Skilled Worker (with the licensed sponsor register), Global Talent
 - **Netherlands**: Highly skilled migrant (with the IND sponsor register), EU Blue Card, orientation year
+- **Austria**: Red-White-Red Card (very highly qualified, shortage occupations, key workers), job-seeker visa, EU Blue Card
+- **Ireland**: Critical Skills Employment Permit, General Employment Permit
+- **Sweden**: Work permit (2026 rules), EU Blue Card, permit to look for work
+- **Portugal**: Highly qualified residency visa, remote work visa, EU Blue Card
+- **Spain**: Highly qualified professionals and EU Blue Card (Large Companies Unit)
+- **EU Blue Card**: shared rules for 25 EU countries, compared with each national permit
 - **Canada**: Express Entry (FSWP and CRS), Provincial Nominee Program, Global Talent Stream
 - **Gulf**: UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman (employer-sponsored visas, attestation, licensed agents)
 - **Scholarships**: DAAD, Chevening, Erasmus Mundus, Stipendium Hungaricum, Türkiye Burslari, MEXT, GKS, HEC Pakistan

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0] - 2026-12-21
+### Added
+- Europe batch 1: country files for Ireland (Critical Skills and General Employment Permits), Austria (Red-White-Red Card categories, job-seeker visa, EU Blue Card), Sweden (work permit, EU Blue Card, permit to look for work), Portugal (highly qualified residency visa, remote work visa, EU Blue Card; Skilled Job Seeker Visa marked not yet available) and Spain (highly qualified professionals and EU Blue Card through UGE).
+- Shared EU Blue Card file used by every EU country in the visa check.
+- Austria points file for the Red-White-Red Card tables; `/points` now covers Austria.
+- Eval scenarios 11 and 12.
+
 ## [0.2.0] - 2026-12-21
 ### Added
 - Points calculator (`/points`, skill section 2a): Canada Express Entry (FSWP grid and CRS) and Germany Opportunity Card. Reads the current table from the official page, scores each factor from the profile, and lists the three changes that add the most points.
