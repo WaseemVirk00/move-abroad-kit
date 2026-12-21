@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.4.1] - 2026-12-21
+### Removed
+- All images and the `icon` setting. The plugin directory refused v0.3.3 because an update may not change images; shipping none keeps updates passing. The listing shows the default placeholder.
+- Structure check now fails if an image or `icon` is added back to `plugin/`.
+
 ## [0.4.0] - 2026-12-21
 ### Added
 - Full intake before any check: passport nationality, age, each degree with length, total years and grades on the original scale, languages, budget, preferred and ruled-out countries; an intake gate stops checks on a partial profile.

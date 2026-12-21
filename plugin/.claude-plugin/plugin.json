@@ -1,13 +1,12 @@
 {
   "name": "move-abroad-kit",
   "displayName": "Move Abroad Kit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Honest, personalised relocation planner: compares countries, shows your eligibility and estimated chances for visas, universities and scholarships, ranks the best countries for you and builds an action plan, all from official sources.",
   "author": {
     "name": "Muhammad Waseem",
     "url": "https://github.com/WaseemVirk00"
   },
-  "icon": "./assets/icon.png",
   "license": "MIT",
   "homepage": "https://github.com/WaseemVirk00/move-abroad-kit",
   "repository": "https://github.com/WaseemVirk00/move-abroad-kit",
