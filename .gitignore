@@ -6,5 +6,3 @@
 *.png
 .env
 __pycache__/
-# The plugin directory icon is the only image allowed in the repo
-!plugin/assets/icon.png

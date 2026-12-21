@@ -111,6 +111,13 @@ for f in PLUGIN.rglob("*"):
             err(f"{relp}: file type not allowed in the plugin folder by the Claude plugin directory")
         elif f.suffix.lower() != ".svg" and f.name != "LICENSE" and f.suffix.lower() in {".md", ".txt", ".json", ".yml", ".yaml"} and f.read_text(encoding="utf-8").startswith("#!"):
             err(f"{relp}: starts with #!")
+# Directory update rule: images must stay exactly as in the live version or be removed. This plugin ships none.
+IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".svg"}
+for f in PLUGIN.rglob("*"):
+    if f.is_file() and f.suffix.lower() in IMAGES:
+        err(f"{f.relative_to(ROOT).as_posix()}: no images in plugin/ (the directory refuses updates that change images)")
+if "icon" in json.loads((PLUGIN / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8")):
+    err("plugin.json: remove 'icon' (no image is shipped)")
 for name in ("README.md", "LICENSE"):
     if not (PLUGIN / name).exists():
         err(f"plugin/{name} is required by the Claude plugin directory")
